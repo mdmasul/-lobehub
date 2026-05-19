@@ -846,6 +846,8 @@ export default {
   'upload.preview.prepareTasks': 'Preparing chunks...',
   'upload.preview.status.pending': 'Preparing to upload...',
   'upload.preview.status.processing': 'Processing file...',
+  'upload.validation.unsupportedFileType':
+    'Unsupported file type: {{files}}. Supported images: JPG, PNG, GIF, WebP. Supported documents include PDF, Word, Excel, PowerPoint, Markdown, text, CSV, JSON, and code files.',
   'upload.validation.videoSizeExceeded':
     'Video file size must not exceed 20MB. Current file size is {{actualSize}}.',
   'viewMode.fullWidth': 'Full Width',
@@ -972,7 +974,11 @@ export default {
   'workingPanel.localFile.closeOther': 'Close Others',
   'workingPanel.localFile.closeRight': 'Close to the Right',
   'workingPanel.localFile.error': "Couldn't load this file",
+  'workingPanel.localFile.preview.raw': 'Raw',
+  'workingPanel.localFile.preview.render': 'Preview',
   'workingPanel.localFile.truncated': 'File preview truncated to {{limit}} characters',
+  'workingPanel.skills.empty': 'No skills found in this project',
+  'workingPanel.skills.title': 'Skills',
   'workingPanel.files.count_one': '{{count}} file',
   'workingPanel.files.count_other': '{{count}} files',
   'workingPanel.files.copyAbsolutePath': 'Copy Path',
